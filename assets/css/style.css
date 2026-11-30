@@ -2189,3 +2189,11 @@ html { font-size-adjust: from-font; }
 
 /* Lien LinkedIn en icône */
 .footer-link--icon { display: inline-flex; align-items: center; min-inline-size: 24px; min-block-size: 24px; }
+
+/* Quiz : la boîte de dialogue native s'affiche au-dessus de tout, y compris du curseur personnalisé.
+   On y rétablit donc le pointeur du système, et on masque le curseur personnalisé tant qu'elle est ouverte. */
+.qm-overlay,
+.qm-overlay * { cursor: auto; }
+.qm-overlay :is(button, a[href], label, summary) { cursor: pointer; }
+.qm-overlay :is(input:not([type="checkbox"], [type="radio"]), textarea) { cursor: text; }
+body:has(.qm-overlay[open]) :is(.cursor-dot, .cursor-ring) { opacity: 0; }
