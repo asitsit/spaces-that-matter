@@ -18,6 +18,21 @@
       "source": "/en/index.html",
       "destination": "/en/",
       "permanent": true
+    },
+    {
+      "source": "/fs",
+      "destination": "/?utm_source=fabrique-spinoza&utm_medium=partenariat&utm_campaign=site-fabrique-spinoza",
+      "permanent": true
+    },
+    {
+      "source": "/fs/",
+      "destination": "/?utm_source=fabrique-spinoza&utm_medium=partenariat&utm_campaign=site-fabrique-spinoza",
+      "permanent": true
+    },
+    {
+      "source": "/FS",
+      "destination": "/?utm_source=fabrique-spinoza&utm_medium=partenariat&utm_campaign=site-fabrique-spinoza",
+      "permanent": true
     }
   ],
   "headers": [
